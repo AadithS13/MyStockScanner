@@ -1,31 +1,31 @@
 feature,label,importance
-sector_ret_1d,sector 1-day,0.05583674
-dow,day of week,0.05445391
-sector_ret_5d,sector 1-week,0.05416761
-dist_low_20,above 20-day low,0.04582638
-dist_sma10,vs 10-day avg,0.041678727
-ret_20d,1-month momentum,0.040844835
-ret_3d,3-day momentum,0.03962678
-atr_pct,volatility (ATR),0.03694219
-bb_position,Bollinger position,0.036442544
-sma20_slope,20-day trend slope,0.03285245
-ret_10d,2-week momentum,0.03250723
-close_in_range,close strength,0.032370444
-ret_5d,1-week momentum,0.03228284
-macd_hist_slope,MACD momentum,0.03225043
-macd_hist,MACD histogram,0.02994263
-gap_pct,overnight gap,0.029647069
-up_days_10,up-days in 10,0.028356288
-bb_width,Bollinger width,0.028271893
-dist_sma50,vs 50-day avg,0.028103577
-rsi_7,"RSI (7, fast)",0.027906077
-vol_ratio,volume surge,0.02776955
-ret_1d,1-day momentum,0.02745055
-rel_strength_5d,relative strength,0.027031561
-hl_range_pct,daily range,0.026965294
-dist_high_20,below 20-day high,0.026217164
-rsi_14,RSI (14),0.0260418
-dist_sma20,vs 20-day avg,0.025342515
-ret_std_10,10-day choppiness,0.024789847
-vol_zscore,volume z-score,0.024225587
-ret_std_20,20-day choppiness,0.02385552
+sector_ret_5d,sector 1-week,0.05984825
+sector_ret_1d,sector 1-day,0.05402869
+dow,day of week,0.04806211
+atr_pct,volatility (ATR),0.043195307
+dist_low_20,above 20-day low,0.040581595
+ret_3d,3-day momentum,0.03960545
+close_in_range,close strength,0.036781564
+dist_sma10,vs 10-day avg,0.03644445
+ret_20d,1-month momentum,0.036251336
+macd_hist_slope,MACD momentum,0.035389826
+bb_position,Bollinger position,0.035059508
+dist_sma20,vs 20-day avg,0.034740236
+gap_pct,overnight gap,0.032827236
+macd_hist,MACD histogram,0.031901512
+dist_high_20,below 20-day high,0.031257033
+sma20_slope,20-day trend slope,0.031047536
+bb_width,Bollinger width,0.030488886
+dist_sma50,vs 50-day avg,0.029996676
+hl_range_pct,daily range,0.029823255
+ret_10d,2-week momentum,0.029494127
+vol_zscore,volume z-score,0.029061506
+rsi_14,RSI (14),0.028578248
+rel_strength_5d,relative strength,0.026710117
+ret_1d,1-day momentum,0.025324626
+vol_ratio,volume surge,0.025166016
+ret_std_20,20-day choppiness,0.02512535
+ret_std_10,10-day choppiness,0.024639742
+rsi_7,"RSI (7, fast)",0.024214294
+up_days_10,up-days in 10,0.023301134
+ret_5d,1-week momentum,0.02105446

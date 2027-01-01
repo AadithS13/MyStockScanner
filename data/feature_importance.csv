@@ -1,31 +1,31 @@
 feature,label,importance
-sector_ret_1d,sector 1-day,0.05445655
-sector_ret_5d,sector 1-week,0.05380974
-dow,day of week,0.050402824
-dist_sma10,vs 10-day avg,0.043847755
-ret_3d,3-day momentum,0.043330856
-atr_pct,volatility (ATR),0.040602744
-bb_width,Bollinger width,0.035345495
-ret_20d,1-month momentum,0.035338886
-macd_hist_slope,MACD momentum,0.03482195
-sma20_slope,20-day trend slope,0.034295484
-dist_low_20,above 20-day low,0.033806685
-macd_hist,MACD histogram,0.033800106
-hl_range_pct,daily range,0.033344526
-bb_position,Bollinger position,0.032641415
-gap_pct,overnight gap,0.032202918
-ret_std_20,20-day choppiness,0.03217595
-dist_sma20,vs 20-day avg,0.029579883
-rsi_7,"RSI (7, fast)",0.029459799
-up_days_10,up-days in 10,0.029016709
-dist_high_20,below 20-day high,0.028869698
-dist_sma50,vs 50-day avg,0.028477913
-close_in_range,close strength,0.028155845
-ret_10d,2-week momentum,0.02811982
-vol_zscore,volume z-score,0.026434395
-rel_strength_5d,relative strength,0.025832443
-ret_std_10,10-day choppiness,0.02552982
-ret_1d,1-day momentum,0.025217833
-ret_5d,1-week momentum,0.025019694
-vol_ratio,volume surge,0.023073677
-rsi_14,RSI (14),0.022988532
+dist_sma10,vs 10-day avg,0.059728287
+sector_ret_5d,sector 1-week,0.055967733
+sector_ret_1d,sector 1-day,0.05422565
+ret_3d,3-day momentum,0.04162152
+dist_low_20,above 20-day low,0.04133603
+atr_pct,volatility (ATR),0.04093657
+dow,day of week,0.040852904
+ret_20d,1-month momentum,0.03767729
+bb_width,Bollinger width,0.036622234
+hl_range_pct,daily range,0.0345004
+bb_position,Bollinger position,0.03275891
+macd_hist_slope,MACD momentum,0.03053098
+sma20_slope,20-day trend slope,0.029813835
+ret_std_10,10-day choppiness,0.029729754
+rsi_7,"RSI (7, fast)",0.0293385
+rsi_14,RSI (14),0.029316986
+vol_ratio,volume surge,0.029130219
+rel_strength_5d,relative strength,0.028745743
+gap_pct,overnight gap,0.02798978
+ret_10d,2-week momentum,0.027937265
+macd_hist,MACD histogram,0.02781117
+ret_5d,1-week momentum,0.02724782
+dist_sma50,vs 50-day avg,0.027166665
+ret_std_20,20-day choppiness,0.02715004
+close_in_range,close strength,0.026758604
+dist_high_20,below 20-day high,0.026740437
+ret_1d,1-day momentum,0.026511054
+dist_sma20,vs 20-day avg,0.025329998
+vol_zscore,volume z-score,0.025166672
+up_days_10,up-days in 10,0.021356914
